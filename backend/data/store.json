@@ -114,7 +114,7 @@
       "name": "Skill Nest Moderator",
       "first_name": "Skill Nest",
       "last_name": "Moderator",
-      "hub": "business",
+      "hub": "skill",
       "role": "admin",
       "headline": "Platform Trust & Safety Administrator",
       "about": "Ensuring safe, verified opportunities and supportive career growth.",
@@ -140,7 +140,7 @@
       "contact_visibility": "private",
       "is_demo": true,
       "created_at": "2026-12-03T14:59:35.739Z",
-      "updated_at": "2026-12-03T14:59:35.739Z"
+      "updated_at": "2026-12-04T03:37:53.710Z"
     },
     {
       "id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
@@ -238,6 +238,31 @@
         "Internship"
       ],
       "updated_at": "2026-12-03T15:02:17.198Z"
+    },
+    {
+      "user_id": "33333333-3333-4333-8333-333333333333",
+      "college": "",
+      "department": "",
+      "degree": "",
+      "year_of_study": "",
+      "graduation_year": "",
+      "status": "professional",
+      "preferred_field": "",
+      "work_experience": [],
+      "internships": [],
+      "achievements": [],
+      "languages_known": [
+        "English"
+      ],
+      "contact_phone": "",
+      "github_url": "",
+      "portfolio_url": "",
+      "resume_url": "",
+      "career_interests": [],
+      "employment_preferences": [
+        "Full-time"
+      ],
+      "updated_at": "2026-12-04T03:37:53.710Z"
     }
   ],
   "business_profiles": [
@@ -597,9 +622,12 @@
         "portfolio"
       ],
       "likes": [
-        "22222222-2222-4222-8222-222222222222"
+        "22222222-2222-4222-8222-222222222222",
+        "33333333-3333-4333-8333-333333333333"
       ],
-      "saves": [],
+      "saves": [
+        "33333333-3333-4333-8333-333333333333"
+      ],
       "comments": [
         {
           "id": "c-1",
@@ -671,6 +699,16 @@
   ],
   "notifications": [
     {
+      "id": "0f1be081-0e5c-467e-abf6-dd3b3884404a",
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "type": "post_like",
+      "title": "Skill Nest Moderator liked your post",
+      "body": "Demo post: Just completed my Campus Study Buddy Matcher using React and PostgreS",
+      "link": "home",
+      "is_read": false,
+      "created_at": "2026-12-04T03:38:13.208Z"
+    },
+    {
       "id": "7836e4f2-d98a-4ab7-8e32-d8e745e329c9",
       "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
       "type": "welcome",
@@ -692,6 +730,29 @@
     }
   ],
   "ai_chat_history": [
+    {
+      "id": "d92af4cf-8b5e-42f8-9f3f-1c882cb23638",
+      "user_id": "33333333-3333-4333-8333-333333333333",
+      "session_title": "hi iam ashika",
+      "language": "en",
+      "messages": [
+        {
+          "id": "7368be60-afb6-4c79-bfcf-708bd17fdf1d",
+          "role": "user",
+          "text": "hi iam ashika",
+          "ts": "2026-12-04T03:39:06.341Z"
+        },
+        {
+          "id": "561cdfb8-cb2d-4179-92b0-27a7d4159927",
+          "role": "assistant",
+          "text": "Rule-based answer for your question: \"hi iam ashika\"\n\nBased on your current skills (trust & safety, moderation, analytics):\n1. Use Skill Gap Analysis or Career Simulator to compare target roles against your skills.\n2. Generate a weekly/semester plan in Learning Roadmap and pair it with verified courses in Free Course Finder.\n3. To unlock live open-ended Q&A for any question, click \"Connect Google AI Studio Key\" above and paste your Gemini API key from aistudio.google.com.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-04T03:39:06.341Z"
+        }
+      ],
+      "created_at": "2026-12-04T03:39:06.341Z",
+      "updated_at": "2026-12-04T03:39:06.341Z"
+    },
     {
       "id": "97fc5e32-8f8d-49ba-a5e2-d3955f9a371a",
       "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
@@ -768,7 +829,18 @@
       "updated_at": "2026-12-03T15:27:07.300Z"
     }
   ],
-  "reports": [],
+  "reports": [
+    {
+      "id": "d82c626a-4789-46da-a0c3-6f6383a1b0b6",
+      "reporter_id": "33333333-3333-4333-8333-333333333333",
+      "target_type": "post",
+      "target_id": "post-1",
+      "reason": "Inappropriate or spam content",
+      "status": "open",
+      "admin_notes": "",
+      "created_at": "2026-12-04T03:38:11.072Z"
+    }
+  ],
   "user_settings": [
     {
       "user_id": "11111111-1111-4111-8111-111111111111",
@@ -797,14 +869,14 @@
     {
       "user_id": "33333333-3333-4333-8333-333333333333",
       "language": "en",
-      "theme": "light",
+      "theme": "dark",
       "email_notifications": true,
       "push_notifications": true,
       "profile_visibility": "public",
       "contact_visibility": "private",
       "messaging_permission": "connections",
       "blocked_user_ids": [],
-      "updated_at": "2026-12-03T14:59:35.739Z"
+      "updated_at": "2026-12-04T03:38:42.811Z"
     },
     {
       "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",

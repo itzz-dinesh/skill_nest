@@ -36,6 +36,10 @@ export function createApp() {
   );
   app.use(requestLogger);
 
+  app.get('/', (_req, res) => {
+    res.redirect(env.frontendOrigin.split(',')[0].trim());
+  });
+
   app.get('/health', (_req, res) => {
     res.json({
       ok: true,
