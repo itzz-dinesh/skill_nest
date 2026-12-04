@@ -1,0 +1,823 @@
+{
+  "users": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "email": "arjun@demo.skillnest.local",
+      "passwordHash": "fdb33559b9c11477a99b2185575d903b:14d37928dbe569ba680d6c121b270a77e5d1158296f81542b5e30e3cbc567200804d4062c62c4ea9c162f246b6d72388f7703d6937111bc73d4179f0d0de2342",
+      "emailVerified": true,
+      "isDemo": true,
+      "createdAt": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "email": "priya@demo.skillnest.local",
+      "passwordHash": "65c4dffcc28097f9eba170c74d5833e5:fba0267b019228e9d31f2d6eabe480c21089ffbbec59d6a502d90c7006d6f551cd907f2edf802eaf78b67e3b7e77485278b42301af000c2c0e6585d5077fc414",
+      "emailVerified": true,
+      "isDemo": true,
+      "createdAt": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "email": "admin@demo.skillnest.local",
+      "passwordHash": "1b398657e8750a6209923e4ac6b173d3:bee86dd06e34607ce52920b6204d5af71697d756a7728ca95e40c13ff64b3a45fe34f25e248159f1710d266461380f92f3403ac5d58e22f8853c17a2f837081f",
+      "emailVerified": true,
+      "isDemo": true,
+      "createdAt": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "email": "ashikachithra2108@gmail.com",
+      "passwordHash": "af6cbddb165f249425574e034886c2d8:d266ac0a52099b6eec1bfc2776e596db08464e6cb8b502f3b96b3cdc66d9a9bf0a1a43451ea98353ec4fbb8b361d4e393d798f2481fbe643cbe09f361b333b62",
+      "emailVerified": true,
+      "isDemo": false,
+      "createdAt": "2026-12-03T15:02:17.198Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "email": "arjun@demo.skillnest.local",
+      "name": "Arjun Karthik",
+      "first_name": "Arjun",
+      "last_name": "Karthik",
+      "hub": "skill",
+      "role": "student",
+      "headline": "Final-Year B.Tech CS Student | Full-Stack & AI Enthusiast",
+      "about": "Building accessible web applications and exploring applied machine learning.",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "education": "B.Tech Computer Science, Anna University (2027)",
+      "company": "",
+      "skills": [
+        "javascript",
+        "react",
+        "python",
+        "sql",
+        "git"
+      ],
+      "soft_skills": [
+        "communication",
+        "problem solving",
+        "teamwork"
+      ],
+      "avatar_url": "",
+      "cover_url": "",
+      "is_minor": false,
+      "birth_year": 2004,
+      "is_suspended": false,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "email": "priya@demo.skillnest.local",
+      "name": "Priya Sundaram",
+      "first_name": "Priya",
+      "last_name": "Sundaram",
+      "hub": "business",
+      "role": "recruiter",
+      "headline": "Talent Lead at GreenLeaf Tech Labs",
+      "about": "Connecting emerging developers and designers with high-impact product teams.",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "education": "MBA HR & Technology Management",
+      "company": "GreenLeaf Tech Labs",
+      "skills": [
+        "talent acquisition",
+        "react",
+        "node.js",
+        "product design"
+      ],
+      "soft_skills": [
+        "leadership",
+        "mentoring"
+      ],
+      "avatar_url": "",
+      "cover_url": "",
+      "is_minor": false,
+      "birth_year": 1994,
+      "is_suspended": false,
+      "profile_visibility": "public",
+      "contact_visibility": "connections",
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "email": "admin@demo.skillnest.local",
+      "name": "Skill Nest Moderator",
+      "first_name": "Skill Nest",
+      "last_name": "Moderator",
+      "hub": "business",
+      "role": "admin",
+      "headline": "Platform Trust & Safety Administrator",
+      "about": "Ensuring safe, verified opportunities and supportive career growth.",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "education": "Platform Operations",
+      "company": "Skill Nest",
+      "skills": [
+        "trust & safety",
+        "moderation",
+        "analytics"
+      ],
+      "soft_skills": [
+        "governance"
+      ],
+      "avatar_url": "",
+      "cover_url": "",
+      "is_minor": false,
+      "birth_year": 1990,
+      "is_suspended": false,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "email": "ashikachithra2108@gmail.com",
+      "name": "ashika",
+      "first_name": "ashika",
+      "last_name": "",
+      "hub": "skill",
+      "role": "student",
+      "headline": "student on Skill Nest",
+      "about": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "education": "",
+      "company": "",
+      "skills": [],
+      "soft_skills": [],
+      "avatar_url": "",
+      "cover_url": "",
+      "is_minor": false,
+      "birth_year": 2008,
+      "is_suspended": false,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "is_demo": false,
+      "created_at": "2026-12-03T15:02:17.198Z",
+      "updated_at": "2026-12-03T15:06:39.141Z"
+    }
+  ],
+  "student_profiles": [
+    {
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "college": "College of Engineering, Guindy",
+      "department": "Computer Science & Engineering",
+      "degree": "B.Tech",
+      "year_of_study": "4th Year",
+      "graduation_year": "2027",
+      "status": "student",
+      "preferred_field": "Full-Stack Web Development",
+      "work_experience": [],
+      "internships": [
+        {
+          "role": "Frontend Intern",
+          "org": "Campus Innovation Cell",
+          "duration": "May 2026 - Jul 2026",
+          "summary": "Built student event portal with React."
+        }
+      ],
+      "achievements": [
+        "Smart India Hackathon Regional Finalist"
+      ],
+      "languages_known": [
+        "English",
+        "Tamil"
+      ],
+      "contact_phone": "+91-90000-00001",
+      "github_url": "https://github.com/example-arjun",
+      "portfolio_url": "https://example.com/arjun",
+      "resume_url": "",
+      "career_interests": [
+        "Software Developer",
+        "AI Engineer",
+        "Web Developer"
+      ],
+      "employment_preferences": [
+        "Internship",
+        "Full-time",
+        "Remote"
+      ],
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "college": "",
+      "department": "",
+      "degree": "",
+      "year_of_study": "",
+      "graduation_year": "",
+      "status": "student",
+      "preferred_field": "",
+      "work_experience": [],
+      "internships": [],
+      "achievements": [],
+      "languages_known": [
+        "English"
+      ],
+      "contact_phone": "",
+      "github_url": "",
+      "portfolio_url": "",
+      "resume_url": "",
+      "career_interests": [],
+      "employment_preferences": [
+        "Full-time",
+        "Internship"
+      ],
+      "updated_at": "2026-12-03T15:02:17.198Z"
+    }
+  ],
+  "business_profiles": [
+    {
+      "user_id": "22222222-2222-4222-8222-222222222222",
+      "designation": "Talent Acquisition Lead",
+      "working_field": "Software & Sustainable Tech",
+      "company_name": "GreenLeaf Tech Labs",
+      "industry_category": "SaaS / CleanTech",
+      "company_logo_url": "",
+      "company_cover_url": "",
+      "company_description": "A mid-sized product studio building energy and learning software.",
+      "company_size": "51-200 employees",
+      "company_website": "https://example.com/greenleaf",
+      "business_email": "careers@demo.skillnest.local",
+      "contact_phone": "+91-90000-00002",
+      "hiring_requirements": "Seeking React/Node developers and data interns with strong project portfolios.",
+      "required_skills": [
+        "react",
+        "node.js",
+        "sql",
+        "python"
+      ],
+      "company_location": "Bengaluru, India",
+      "professional_experience": "8 years in technical recruiting",
+      "verification_status": "verified",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "designation": "Hiring Lead",
+      "working_field": "",
+      "company_name": "",
+      "industry_category": "",
+      "company_logo_url": "",
+      "company_cover_url": "",
+      "company_description": "",
+      "company_size": "",
+      "company_website": "",
+      "business_email": "ashikachithra2108@gmail.com",
+      "contact_phone": "",
+      "hiring_requirements": "",
+      "required_skills": [],
+      "company_location": "",
+      "professional_experience": "",
+      "verification_status": "unverified",
+      "updated_at": "2026-12-03T15:06:11.938Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-fcc-rwd",
+      "title": "Responsive Web Design",
+      "provider": "freeCodeCamp",
+      "duration": "300 hours (self-paced)",
+      "skill_level": "Beginner",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "certificate_info": "Free verified certification upon completing required projects on freeCodeCamp",
+      "skills_covered": [
+        "html/css",
+        "ui/ux design",
+        "responsive design"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-fcc-js",
+      "title": "JavaScript Algorithms and Data Structures",
+      "provider": "freeCodeCamp",
+      "duration": "300 hours (self-paced)",
+      "skill_level": "Beginner",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+      "certificate_info": "Free verified certification upon completing required projects on freeCodeCamp",
+      "skills_covered": [
+        "javascript",
+        "problem solving",
+        "algorithms"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-ms-azure",
+      "title": "Microsoft Azure Fundamentals",
+      "provider": "Microsoft Learn",
+      "duration": "10 hours",
+      "skill_level": "Beginner",
+      "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+      "certificate_info": "Free learning modules & badges; official certification exam is separate/paid",
+      "skills_covered": [
+        "cloud computing",
+        "azure"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-ms-node",
+      "title": "Build JavaScript Applications with Node.js",
+      "provider": "Microsoft Learn",
+      "duration": "6 hours",
+      "skill_level": "Intermediate",
+      "url": "https://learn.microsoft.com/en-us/training/paths/build-javascript-applications-nodejs/",
+      "certificate_info": "Free learning modules and achievement badges on Microsoft Learn",
+      "skills_covered": [
+        "javascript",
+        "node.js",
+        "rest api"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-cisco-cyber",
+      "title": "Introduction to Cybersecurity",
+      "provider": "Cisco Networking Academy",
+      "duration": "6 hours",
+      "skill_level": "Beginner",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "certificate_info": "Free digital badge upon completion on Cisco Networking Academy",
+      "skills_covered": [
+        "cybersecurity",
+        "network security"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-google-ml",
+      "title": "Machine Learning Crash Course",
+      "provider": "Google Developers",
+      "duration": "15 hours",
+      "skill_level": "Intermediate",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "certificate_info": "Free self-study course; no formal certificate issued",
+      "skills_covered": [
+        "machine learning",
+        "python",
+        "data analysis"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-nptel-py",
+      "title": "Programming, Data Structures and Algorithms using Python",
+      "provider": "NPTEL",
+      "duration": "8 weeks",
+      "skill_level": "Intermediate",
+      "url": "https://nptel.ac.in/courses",
+      "certificate_info": "Free learning access; proctored exam certificate has an optional exam fee",
+      "skills_covered": [
+        "python",
+        "algorithms",
+        "problem solving"
+      ],
+      "is_verified": true
+    },
+    {
+      "id": "course-swayam-dbms",
+      "title": "Database Management System",
+      "provider": "SWAYAM",
+      "duration": "8 weeks",
+      "skill_level": "Intermediate",
+      "url": "https://swayam.gov.in/",
+      "certificate_info": "Free learning access; optional proctored certificate exam has a standard fee",
+      "skills_covered": [
+        "sql",
+        "postgresql",
+        "database design"
+      ],
+      "is_verified": true
+    }
+  ],
+  "saved_courses": [],
+  "course_progress": [
+    {
+      "id": "cp-1",
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "course_id": "course-fcc-rwd",
+      "status": "completed",
+      "progress_pct": 100,
+      "completed_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "title": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "issue_date": "2026-08",
+      "credential_url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "owner": "11111111-1111-4111-8111-111111111111",
+      "title": "Campus Study Buddy Matcher",
+      "description": "Peer study group web app built with React, Express, and PostgreSQL featuring schedule matching.",
+      "technologies": [
+        "react",
+        "node.js",
+        "postgresql",
+        "tailwind css"
+      ],
+      "image_url": "",
+      "github_url": "https://github.com/example-arjun/study-buddy",
+      "live_url": "",
+      "skills_demonstrated": [
+        "react",
+        "sql",
+        "ui/ux design"
+      ],
+      "completion_date": "2026-09",
+      "created_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "learning_tasks": [
+    {
+      "id": "lt-1",
+      "owner": "11111111-1111-4111-8111-111111111111",
+      "title": "Build REST API authentication module with Express",
+      "stage": "Intermediate",
+      "done": true,
+      "created_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "lt-2",
+      "owner": "11111111-1111-4111-8111-111111111111",
+      "title": "Practice 10 SQL join & indexing exercises",
+      "stage": "Intermediate",
+      "done": false,
+      "created_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "career_assessments": [],
+  "career_recommendations": [],
+  "learning_roadmaps": [],
+  "roadmap_tasks": [],
+  "resumes": [],
+  "mock_interviews": [
+    {
+      "id": "83b6aa1b-085f-45f5-8c2e-f2bfc1ce06a1",
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "target_role": "Full-Stack Web Developer",
+      "question_type": "Technical",
+      "difficulty": "Intermediate",
+      "questions": [
+        "Walk through how you would structure a project for Full-Stack Web Developer from requirements to testing.",
+        "Describe a technical bug or bottleneck you solved recently and how you verified the fix.",
+        "How do you handle data validation, security, and edge cases in your primary tech stack?"
+      ],
+      "answers": [],
+      "feedback": null,
+      "source": "rule-based-fallback",
+      "created_at": "2026-12-03T15:14:19.539Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "owner": "22222222-2222-4222-8222-222222222222",
+      "company_name": "GreenLeaf Tech Labs",
+      "title": "Junior Full-Stack Developer (React & Node.js)",
+      "description": "Join our product engineering team to build accessible dashboards, REST APIs, and Postgres-backed workflows.",
+      "skills": [
+        "javascript",
+        "react",
+        "node.js",
+        "sql"
+      ],
+      "preferred_skills": [
+        "git",
+        "tailwind css"
+      ],
+      "qualification": "B.Tech / B.E. / B.Sc CS or equivalent portfolio",
+      "experience_required": "0-2 years",
+      "location": "Bengaluru / Remote",
+      "employment_type": "Full-time",
+      "work_mode": "Hybrid",
+      "salary_range": "₹5.5 LPA - ₹8 LPA",
+      "deadline": "2027-02-28",
+      "vacancies": 3,
+      "age_appropriate_for_minors": false,
+      "status": "open",
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "job-2",
+      "owner": "22222222-2222-4222-8222-222222222222",
+      "company_name": "GreenLeaf Tech Labs",
+      "title": "AI & Data Analytics Intern",
+      "description": "Work with mentors on data cleaning, exploratory Python notebooks, and transparent skill analytics.",
+      "skills": [
+        "python",
+        "sql",
+        "data analysis"
+      ],
+      "preferred_skills": [
+        "machine learning",
+        "git"
+      ],
+      "qualification": "Undergraduate student in CS, IT, or Data Science",
+      "experience_required": "Student / Fresher",
+      "location": "Remote",
+      "employment_type": "Internship",
+      "work_mode": "Remote",
+      "salary_range": "₹15,000 / month",
+      "deadline": "2027-01-31",
+      "vacancies": 2,
+      "age_appropriate_for_minors": true,
+      "status": "open",
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "applications": [],
+  "saved_jobs": [],
+  "shortlisted_candidates": [],
+  "interviews": [],
+  "posts": [
+    {
+      "id": "c322e74f-4aa9-439a-8d24-98257d5d7841",
+      "owner": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "category": "job",
+      "body": "jobs available on designind",
+      "image_url": "",
+      "hashtags": [],
+      "likes": [
+        "bc66cb1e-6705-42e6-b682-25b97ee1fe77"
+      ],
+      "saves": [
+        "bc66cb1e-6705-42e6-b682-25b97ee1fe77"
+      ],
+      "comments": [
+        {
+          "id": "2fa07cf2-5f86-4f25-b87c-d2bfad1b1a22",
+          "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+          "body": "hi ashika",
+          "created_at": "2026-12-03T15:11:33.216Z"
+        }
+      ],
+      "is_flagged": false,
+      "is_demo": false,
+      "created_at": "2026-12-03T15:11:21.809Z",
+      "updated_at": "2026-12-03T15:11:21.809Z"
+    },
+    {
+      "id": "post-1",
+      "owner": "11111111-1111-4111-8111-111111111111",
+      "category": "project",
+      "body": "Demo post: Just completed my Campus Study Buddy Matcher using React and PostgreSQL! Looking forward to feedback from fellow developers. #webdev #react #portfolio",
+      "image_url": "",
+      "hashtags": [
+        "webdev",
+        "react",
+        "portfolio"
+      ],
+      "likes": [
+        "22222222-2222-4222-8222-222222222222"
+      ],
+      "saves": [],
+      "comments": [
+        {
+          "id": "c-1",
+          "user_id": "22222222-2222-4222-8222-222222222222",
+          "body": "Great clean project scope! Keep documenting your architecture decisions.",
+          "created_at": "2026-12-03T14:59:35.739Z"
+        }
+      ],
+      "is_flagged": false,
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "id": "post-2",
+      "owner": "22222222-2222-4222-8222-222222222222",
+      "category": "job",
+      "body": "Demo update: GreenLeaf Tech Labs is hiring a Junior Full-Stack Developer and an AI & Data Analytics Intern. Apply through the Job tab with your project portfolio! #hiring #internship #fullstack",
+      "image_url": "",
+      "hashtags": [
+        "hiring",
+        "internship",
+        "fullstack"
+      ],
+      "likes": [
+        "11111111-1111-4111-8111-111111111111"
+      ],
+      "saves": [],
+      "comments": [],
+      "is_flagged": false,
+      "is_demo": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1",
+      "requester_id": "11111111-1111-4111-8111-111111111111",
+      "addressee_id": "22222222-2222-4222-8222-222222222222",
+      "status": "accepted",
+      "is_following": true,
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-1",
+      "member_ids": [
+        "11111111-1111-4111-8111-111111111111",
+        "22222222-2222-4222-8222-222222222222"
+      ],
+      "created_at": "2026-12-03T14:59:35.739Z",
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "conversation_id": "conv-1",
+      "sender_id": "22222222-2222-4222-8222-222222222222",
+      "body": "Hi Arjun, welcome to Skill Nest! Feel free to share your portfolio when applying to our internship.",
+      "attachment_url": "",
+      "attachment_name": "",
+      "is_read": false,
+      "created_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "7836e4f2-d98a-4ab7-8e32-d8e745e329c9",
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "type": "welcome",
+      "title": "Welcome to Skill Nest",
+      "body": "Complete your profile to unlock AI matching and networking.",
+      "link": "profile",
+      "is_read": true,
+      "created_at": "2026-12-03T15:02:17.250Z"
+    },
+    {
+      "id": "notif-1",
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "type": "welcome",
+      "title": "Welcome to Skill Nest 2.0",
+      "body": "Complete your AI Career Assessment to unlock a personalized learning roadmap.",
+      "link": "assessment",
+      "is_read": false,
+      "created_at": "2026-12-03T14:59:35.739Z"
+    }
+  ],
+  "ai_chat_history": [
+    {
+      "id": "97fc5e32-8f8d-49ba-a5e2-d3955f9a371a",
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "session_title": "hi",
+      "language": "en",
+      "messages": [
+        {
+          "id": "563ddd55-2587-4c0c-a205-1662cbe36089",
+          "role": "user",
+          "text": "hi",
+          "ts": "2026-12-03T15:08:02.691Z"
+        },
+        {
+          "id": "704faed6-17d2-4b73-bc81-e4f9c7c1748d",
+          "role": "assistant",
+          "text": "Rule-based Career Mentor guidance (configure GEMINI_API_KEY for live Gemini responses):\n\nBased on your current skills (foundational skills) and query \"hi\":\n1. Compare your skills against a target role in Skill Gap Analysis or Career Simulator.\n2. Complete a verified course in Free Course Finder and log progress in your Roadmap.\n3. Document a real project in Portfolio before applying via the Job tab.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-03T15:08:02.691Z"
+        },
+        {
+          "id": "47b4e32e-50db-45f7-9f86-81e9c936174e",
+          "role": "user",
+          "text": "hi",
+          "ts": "2026-12-03T15:26:09.084Z"
+        },
+        {
+          "id": "adf5e0e8-3b6c-40ab-aed7-ff381849c8c0",
+          "role": "assistant",
+          "text": "Rule-based answer for your question: \"hi\"\n\nBased on your current skills (foundational skills):\n1. Use Skill Gap Analysis or Career Simulator to compare target roles against your skills.\n2. Generate a weekly/semester plan in Learning Roadmap and pair it with verified courses in Free Course Finder.\n3. To unlock live open-ended Q&A for any question, click \"Connect Google AI Studio Key\" above and paste your Gemini API key from aistudio.google.com.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-03T15:26:09.084Z"
+        },
+        {
+          "id": "c864b489-cb57-4988-9c63-1866bc802a86",
+          "role": "user",
+          "text": "recommennd a job",
+          "ts": "2026-12-03T15:26:32.470Z"
+        },
+        {
+          "id": "99e4df5b-24bd-412a-92fb-98db22ce454e",
+          "role": "assistant",
+          "text": "For finding jobs & internships (\"recommennd a job\"):\n- Open the Job tab to see openings ranked by your deterministic skill match against foundational skills.\n- Apply with a concise cover note referencing a Portfolio project, and track status updates in My Applications.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-03T15:26:32.470Z"
+        },
+        {
+          "id": "e0559359-58de-4f60-a250-f77d0e7abcd7",
+          "role": "user",
+          "text": "hi",
+          "ts": "2026-12-03T15:26:43.252Z"
+        },
+        {
+          "id": "a24eea9a-a009-451a-bc96-bfe3b355ec5b",
+          "role": "assistant",
+          "text": "Rule-based answer for your question: \"hi\"\n\nBased on your current skills (foundational skills):\n1. Use Skill Gap Analysis or Career Simulator to compare target roles against your skills.\n2. Generate a weekly/semester plan in Learning Roadmap and pair it with verified courses in Free Course Finder.\n3. To unlock live open-ended Q&A for any question, click \"Connect Google AI Studio Key\" above and paste your Gemini API key from aistudio.google.com.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-03T15:26:43.252Z"
+        },
+        {
+          "id": "aca3720a-0e4d-412a-ba3f-74ed8fe1bb31",
+          "role": "user",
+          "text": "what is your name",
+          "ts": "2026-12-03T15:27:07.300Z"
+        },
+        {
+          "id": "9dfe4e7c-eed3-4dc7-81fe-48848c0569b7",
+          "role": "assistant",
+          "text": "Rule-based answer for your question: \"what is your name\"\n\nBased on your current skills (foundational skills):\n1. Use Skill Gap Analysis or Career Simulator to compare target roles against your skills.\n2. Generate a weekly/semester plan in Learning Roadmap and pair it with verified courses in Free Course Finder.\n3. To unlock live open-ended Q&A for any question, click \"Connect Google AI Studio Key\" above and paste your Gemini API key from aistudio.google.com.",
+          "source": "rule-based-fallback",
+          "ts": "2026-12-03T15:27:07.300Z"
+        }
+      ],
+      "created_at": "2026-12-03T15:08:02.691Z",
+      "updated_at": "2026-12-03T15:27:07.300Z"
+    }
+  ],
+  "reports": [],
+  "user_settings": [
+    {
+      "user_id": "11111111-1111-4111-8111-111111111111",
+      "language": "en",
+      "theme": "light",
+      "email_notifications": true,
+      "push_notifications": true,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "messaging_permission": "connections",
+      "blocked_user_ids": [],
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "user_id": "22222222-2222-4222-8222-222222222222",
+      "language": "en",
+      "theme": "light",
+      "email_notifications": true,
+      "push_notifications": true,
+      "profile_visibility": "public",
+      "contact_visibility": "connections",
+      "messaging_permission": "everyone",
+      "blocked_user_ids": [],
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "user_id": "33333333-3333-4333-8333-333333333333",
+      "language": "en",
+      "theme": "light",
+      "email_notifications": true,
+      "push_notifications": true,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "messaging_permission": "connections",
+      "blocked_user_ids": [],
+      "updated_at": "2026-12-03T14:59:35.739Z"
+    },
+    {
+      "user_id": "bc66cb1e-6705-42e6-b682-25b97ee1fe77",
+      "language": "en",
+      "theme": "dark",
+      "email_notifications": true,
+      "push_notifications": true,
+      "profile_visibility": "public",
+      "contact_visibility": "private",
+      "messaging_permission": "connections",
+      "blocked_user_ids": [],
+      "updated_at": "2026-12-03T23:26:18.556Z"
+    }
+  ],
+  "reset_tokens": []
+}
